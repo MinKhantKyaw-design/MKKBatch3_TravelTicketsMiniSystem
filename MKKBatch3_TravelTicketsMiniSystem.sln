@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MKKBatch3_TravelTicketsMiniSystem.ConsoleApp", "MKKBatch3_TravelTicketsMiniSystem.ConsoleApp\MKKBatch3_TravelTicketsMiniSystem.ConsoleApp.csproj", "{AE5BED20-0D6F-4BFC-95B2-80A81B038D8A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MKKBatch3_TravelTicketsMiniSystem.Dapper", "MKKBatch3_TravelTicketsMiniSystem.Dapper\MKKBatch3_TravelTicketsMiniSystem.Dapper.csproj", "{46C4BFCB-6EAE-4ABE-B3F8-C3D9E2A81EE4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MKKBatch3_TravelTicketsMiniSystem.EFCoreDBFirst", "MKKBatch3_TravelTicketsMiniSystem.EFCoreDBFirst\MKKBatch3_TravelTicketsMiniSystem.EFCoreDBFirst.csproj", "{5502E803-15AC-48EB-9D0C-DB5FDA402499}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MKKBatch3_TravelTicketsMiniSystem.Database", "MKKBatch3_TravelTicketsMiniSystem.Database\MKKBatch3_TravelTicketsMiniSystem.Database.csproj", "{491F9061-ABEE-4D6E-B988-12CF415DEB1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MKKBatch3_TravelTicketsMiniSystem.WinFormsApp", "MKKBatch3_TravelTicketsMiniSystem.WinFormsApp\MKKBatch3_TravelTicketsMiniSystem.WinFormsApp.csproj", "{E6816B0E-0221-4A98-B804-D855468C8A8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE5BED20-0D6F-4BFC-95B2-80A81B038D8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE5BED20-0D6F-4BFC-95B2-80A81B038D8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE5BED20-0D6F-4BFC-95B2-80A81B038D8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE5BED20-0D6F-4BFC-95B2-80A81B038D8A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46C4BFCB-6EAE-4ABE-B3F8-C3D9E2A81EE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46C4BFCB-6EAE-4ABE-B3F8-C3D9E2A81EE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46C4BFCB-6EAE-4ABE-B3F8-C3D9E2A81EE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46C4BFCB-6EAE-4ABE-B3F8-C3D9E2A81EE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5502E803-15AC-48EB-9D0C-DB5FDA402499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5502E803-15AC-48EB-9D0C-DB5FDA402499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5502E803-15AC-48EB-9D0C-DB5FDA402499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5502E803-15AC-48EB-9D0C-DB5FDA402499}.Release|Any CPU.Build.0 = Release|Any CPU
+		{491F9061-ABEE-4D6E-B988-12CF415DEB1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{491F9061-ABEE-4D6E-B988-12CF415DEB1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{491F9061-ABEE-4D6E-B988-12CF415DEB1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{491F9061-ABEE-4D6E-B988-12CF415DEB1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6816B0E-0221-4A98-B804-D855468C8A8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6816B0E-0221-4A98-B804-D855468C8A8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6816B0E-0221-4A98-B804-D855468C8A8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6816B0E-0221-4A98-B804-D855468C8A8F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF5DD6A9-19F0-49DC-A7E7-6754B68BA2D7}
+	EndGlobalSection
+EndGlobal
